@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c14"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" rx="16" fill="url(#bgGrad3)"/>
+  <text x="320" y="26" font-family="monospace" font-size="10.5" fill="#b4befe" text-anchor="middle" letter-spacing="1.5">FRONT VIEW: $50,000+ CARBON STEERING WHEEL</text>
+
+  <path d="M185,78 C155,78 145,102 145,135 L145,215 C145,248 162,262 192,262 L238,262 C255,262 262,242 275,232 L365,232 C378,242 385,262 402,262 L448,262 C478,262 495,248 495,215 L495,135 C495,102 485,78 455,78 L395,78 C378,78 368,62 320,62 C272,62 262,78 245,78 Z"
+        fill="#141622" stroke="#6c7086" stroke-width="2.2"/>
+  <rect x="148" y="110" width="32" height="122" rx="14" fill="#24273a" stroke="#a5adcb" stroke-width="1.2"/>
+  <rect x="460" y="110" width="32" height="122" rx="14" fill="#24273a" stroke="#a5adcb" stroke-width="1.2"/>
+
+  <g>
+    <circle cx="268" cy="76" r="4" fill="#00e676"/><circle cx="280" cy="76" r="4" fill="#00e676"/><circle cx="292" cy="76" r="4" fill="#00e676"/>
+    <circle cx="304" cy="76" r="4" fill="#e10600"/><circle cx="316" cy="76" r="4" fill="#e10600"/><circle cx="328" cy="76" r="4" fill="#e10600"/>
+    <circle cx="340" cy="76" r="4" fill="#38bdf8"/><circle cx="352" cy="76" r="4" fill="#38bdf8"/><circle cx="364" cy="76" r="4" fill="#38bdf8"/>
+  </g>
+
+  <rect x="248" y="92" width="144" height="72" rx="6" fill="#05070e" stroke="#b4befe" stroke-width="1.5"/>
+  <text x="320" y="138" font-family="sans-serif" font-size="40" fill="#ffffff" text-anchor="middle" font-weight="bold">7</text>
+  <text x="262" y="112" font-family="monospace" font-size="9" fill="#00e676">11,640</text>
+  <text x="378" y="112" font-family="monospace" font-size="9" fill="#f9e2af" text-anchor="end">329 KM/H</text>
+  <text x="262" y="156" font-family="monospace" font-size="8.5" fill="#b4befe">BB 56.5%</text>
+  <text x="378" y="156" font-family="monospace" font-size="8.5" fill="#00d2be" text-anchor="end">BAT 84%</text>
+
+  <circle cx="204" cy="112" r="10" fill="#e10600" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="222" cy="136" r="10" fill="#f9e2af" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="204" cy="162" r="10" fill="#38bdf8" stroke="#fff" stroke-width="1.2"/>
+
+  <circle cx="436" cy="112" r="10" fill="#00e676" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="418" cy="136" r="10" fill="#b4befe" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="436" cy="162" r="10" fill="#f38ba8" stroke="#fff" stroke-width="1.2"/>
+
+  <circle cx="272" cy="196" r="14" fill="#1e2030" stroke="#f9e2af" stroke-width="2"/>
+  <line x1="272" y1="196" x2="280" y2="186" stroke="#f9e2af" stroke-width="2"/>
+  <circle cx="320" cy="196" r="15" fill="#1e2030" stroke="#e10600" stroke-width="2"/>
+  <line x1="320" y1="196" x2="320" y2="184" stroke="#e10600" stroke-width="2"/>
+  <circle cx="368" cy="196" r="14" fill="#1e2030" stroke="#00d2be" stroke-width="2"/>
+  <line x1="368" y1="196" x2="360" y2="187" stroke="#00d2be" stroke-width="2"/>
+
+  <line x1="194" y1="112" x2="112" y2="100" stroke="#e10600" stroke-width="1.2"/>
+  <text x="18" y="96" font-family="sans-serif" font-size="10.5" fill="#ff758f" font-weight="bold">TEAM RADIO</text>
+  <line x1="212" y1="136" x2="112" y2="136" stroke="#f9e2af" stroke-width="1.2"/>
+  <text x="18" y="140" font-family="sans-serif" font-size="10.5" fill="#f9e2af" font-weight="bold">PIT SPEED LIMIT</text>
+  <line x1="194" y1="162" x2="112" y2="178" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="18" y="182" font-family="sans-serif" font-size="10.5" fill="#38bdf8" font-weight="bold">DRINK PUMP</text>
+
+  <line x1="446" y1="112" x2="528" y2="100" stroke="#00e676" stroke-width="1.2"/>
+  <text x="622" y="96" font-family="sans-serif" font-size="10.5" fill="#00e676" text-anchor="end" font-weight="bold">EXTRA ELECTRIC BOOST</text>
+  <line x1="428" y1="136" x2="528" y2="136" stroke="#b4befe" stroke-width="1.2"/>
+  <text x="622" y="140" font-family="sans-serif" font-size="10.5" fill="#b4befe" text-anchor="end" font-weight="bold">NEUTRAL GEAR</text>
+  <line x1="446" y1="162" x2="528" y2="178" stroke="#f38ba8" stroke-width="1.2"/>
+  <text x="622" y="182" font-family="sans-serif" font-size="10.5" fill="#f38ba8" text-anchor="end" font-weight="bold">BRAKE BALANCE</text>
+
+  <text x="320" y="294" font-family="monospace" font-size="9.5" fill="#a5adcb" text-anchor="middle">ROTARY DIALS LET DRIVERS TUNE BRAKES, POWER &amp; GRIP ON THE FLY</text>
+</svg>

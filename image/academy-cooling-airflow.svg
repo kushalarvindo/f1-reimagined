@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="bgCool" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c14"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" rx="16" fill="url(#bgCool)"/>
+  <text x="320" y="30" font-family="monospace" font-size="11.5" fill="#e4e7ee" text-anchor="middle" letter-spacing="1.5">COOLING NEEDS SPEED (NO RADIATOR FANS)</text>
+
+  <!-- Top Strip: Track Speed (>100 km/h) -->
+  <rect x="28" y="52" width="584" height="106" rx="14" fill="rgba(0,210,190,0.05)" stroke="rgba(0,210,190,0.3)" stroke-width="1.5"/>
+  <text x="48" y="76" font-family="monospace" font-size="12" fill="#00d2be" font-weight="bold">ON TRACK: &gt; 100 KM/H RAM AIR</text>
+  <!-- Streamlines flowing into sidepod radiator -->
+  <path d="M 48,116 L 198,116" stroke="#00d2be" stroke-width="2.5"/>
+  <polygon points="204,116 192,110 192,122" fill="#00d2be"/>
+  <path d="M 48,134 L 198,134" stroke="#00d2be" stroke-width="2.5"/>
+  <polygon points="204,134 192,128 192,140" fill="#00d2be"/>
+  <rect x="216" y="96" width="134" height="48" rx="10" fill="#161923" stroke="#e4e7ee" stroke-width="1.8"/>
+  <text x="283" y="124" font-family="monospace" font-size="11.5" fill="#ffffff" text-anchor="middle">SIDEPOD DUCTS</text>
+  <path d="M 358,120 L 420,120" stroke="#00d2be" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="434" y="114" font-family="monospace" font-size="11.5" fill="#e4e7ee">Keeps engine cool</text>
+  <text x="434" y="132" font-family="monospace" font-size="11.5" fill="#9aa3b2">via pure car speed</text>
+
+  <!-- Bottom Strip: Stationary (0 km/h) -->
+  <rect x="28" y="176" width="584" height="114" rx="14" fill="rgba(225,6,0,0.06)" stroke="rgba(225,6,0,0.35)" stroke-width="1.5"/>
+  <text x="48" y="200" font-family="monospace" font-size="12" fill="#e10600" font-weight="bold">IDLING AT 0 KM/H: NO COOLING FANS</text>
+
+  <text x="118" y="246" font-family="monospace" font-size="12" fill="#6c7488" text-anchor="middle">0 KM/H AIRFLOW</text>
+  <rect x="216" y="220" width="134" height="50" rx="10" fill="#2a0a0a" stroke="#e10600" stroke-width="2"/>
+  <text x="283" y="242" font-family="monospace" font-size="11.5" fill="#ff9e64" text-anchor="middle" font-weight="bold">OVERHEATS</text>
+  <text x="283" y="258" font-family="monospace" font-size="11" fill="#ffffff" text-anchor="middle">&lt; 60 SECONDS</text>
+
+  <text x="380" y="236" font-family="monospace" font-size="11.5" fill="#e4e7ee">Grid wait fix:</text>
+  <text x="380" y="256" font-family="monospace" font-size="11.5" fill="#facc15">Mechanics shove blowers</text>
+  <text x="380" y="272" font-family="monospace" font-size="11.5" fill="#9aa3b2">directly into sidepod intakes</text>
+</svg>

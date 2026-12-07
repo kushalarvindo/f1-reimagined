@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="bgCarbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c14"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="weave" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#232838"/>
+      <rect x="6" width="6" height="6" fill="#141722"/>
+      <rect y="6" width="6" height="6" fill="#141722"/>
+      <rect x="6" y="6" width="6" height="6" fill="#232838"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="320" rx="16" fill="url(#bgCarbon)"/>
+  <text x="320" y="30" font-family="monospace" font-size="11.5" fill="#e4e7ee" text-anchor="middle" letter-spacing="1.5">CARBON FIBER MONOCOQUE &amp; SHELL LAYERS</text>
+
+  <!-- Stacked Autoclave Plies -->
+  <g transform="translate(56, 74)">
+    <polygon points="24,132 198,94 268,144 94,182" fill="#161924" stroke="#6c7488" stroke-width="1.5"/>
+    <polygon points="24,132 198,94 268,144 94,182" fill="url(#weave)" opacity="0.65"/>
+
+    <polygon points="24,96 198,58 268,108 94,146" fill="#1b1f2e" stroke="#9aa3b2" stroke-width="1.5"/>
+    <polygon points="24,96 198,58 268,108 94,146" fill="url(#weave)" opacity="0.75"/>
+
+    <polygon points="24,60 198,22 268,72 94,110" fill="#232838" stroke="#e4e7ee" stroke-width="1.8"/>
+    <polygon points="24,60 198,22 268,72 94,110" fill="url(#weave)" opacity="0.85"/>
+
+    <line x1="145" y1="-4" x2="145" y2="24" stroke="#e10600" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="145,28 140,18 150,18" fill="#e10600"/>
+    <text x="145" y="-10" font-family="monospace" font-size="11" fill="#e10600" text-anchor="middle">AUTOCLAVE BAKED PLIES</text>
+    <text x="146" y="206" font-family="monospace" font-size="11" fill="#9aa3b2" text-anchor="middle">LIGHTER THAN ALUMINUM</text>
+  </g>
+
+  <!-- Right Spec Callout Panel -->
+  <rect x="358" y="62" width="244" height="214" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+
+  <text x="378" y="92" font-family="monospace" font-size="11.5" fill="#00d2be" font-weight="bold">FRONT WING WEIGHT</text>
+  <text x="378" y="114" font-family="monospace" font-size="18" fill="#ffffff" font-weight="bold">One-Hand Lift (~5 kg)</text>
+
+  <line x1="378" y1="130" x2="582" y2="130" stroke="rgba(255,255,255,0.08)"/>
+  <text x="378" y="154" font-family="monospace" font-size="11.5" fill="#e4e7ee" font-weight="bold">SURVIVAL TUB</text>
+  <text x="378" y="174" font-family="monospace" font-size="11.5" fill="#9aa3b2">Stiffer &amp; stronger than steel</text>
+
+  <line x1="378" y1="192" x2="582" y2="192" stroke="rgba(255,255,255,0.08)"/>
+  <text x="378" y="216" font-family="monospace" font-size="11.5" fill="#e10600" font-weight="bold">NO DENTING ON IMPACT</text>
+  <text x="378" y="236" font-family="monospace" font-size="11.5" fill="#9aa3b2">Absorbs crashes by shattering</text>
+  <text x="378" y="252" font-family="monospace" font-size="11.5" fill="#9aa3b2">safely away from driver</text>
+</svg>

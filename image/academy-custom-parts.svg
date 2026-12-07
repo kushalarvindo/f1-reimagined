@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="bgCustom" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c14"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" rx="16" fill="url(#bgCustom)"/>
+  <text x="320" y="30" font-family="monospace" font-size="11.5" fill="#e4e7ee" text-anchor="middle" letter-spacing="1.5">CUSTOM ENGINEERED EVERY SEASON</text>
+
+  <!-- Stat Card 1: Custom Parts -->
+  <rect x="30" y="56" width="182" height="228" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  <!-- Minimalist Wishbone Icon -->
+  <path d="M 68,118 L 121,92 L 174,118" fill="none" stroke="#00d2be" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="121" cy="92" r="5" fill="#e4e7ee"/>
+  <text x="121" y="164" font-family="monospace" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">14,000+</text>
+  <text x="121" y="186" font-family="monospace" font-size="11.5" fill="#00d2be" text-anchor="middle" font-weight="bold">CUSTOM PARTS</text>
+  <text x="121" y="220" font-family="monospace" font-size="11" fill="#9aa3b2" text-anchor="middle">Zero store-bought</text>
+  <text x="121" y="238" font-family="monospace" font-size="11" fill="#9aa3b2" text-anchor="middle">bolts or brackets</text>
+
+  <!-- Stat Card 2: Steering Wheel -->
+  <rect x="229" y="56" width="182" height="228" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  <!-- Minimalist Wheel Silhouette -->
+  <rect x="278" y="84" width="84" height="50" rx="10" fill="#161923" stroke="#e4e7ee" stroke-width="2"/>
+  <rect x="304" y="92" width="32" height="16" rx="3" fill="#00d2be" opacity="0.8"/>
+  <circle cx="294" cy="118" r="4" fill="#e10600"/><circle cx="346" cy="118" r="4" fill="#facc15"/>
+  <text x="320" y="164" font-family="monospace" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="bold">$50K–$100K</text>
+  <text x="320" y="186" font-family="monospace" font-size="11.5" fill="#facc15" text-anchor="middle" font-weight="bold">STEERING WHEEL</text>
+  <text x="320" y="220" font-family="monospace" font-size="11" fill="#9aa3b2" text-anchor="middle">One carbon dash</text>
+  <text x="320" y="238" font-family="monospace" font-size="11" fill="#9aa3b2" text-anchor="middle">built by hand</text>
+
+  <!-- Stat Card 3: Season Launch Build -->
+  <rect x="428" y="56" width="182" height="228" rx="14" fill="rgba(225,6,0,0.06)" stroke="rgba(225,6,0,0.3)" stroke-width="1.5"/>
+  <!-- Minimalist Chassis Silhouette -->
+  <path d="M 454,122 L 500,104 L 560,114 L 584,122 Z" fill="#e10600" opacity="0.85"/>
+  <text x="519" y="164" font-family="monospace" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">$15M+</text>
+  <text x="519" y="186" font-family="monospace" font-size="11.5" fill="#e10600" text-anchor="middle" font-weight="bold">TWO START CARS</text>
+  <text x="519" y="220" font-family="monospace" font-size="11" fill="#e4e7ee" text-anchor="middle">Fresh design from</text>
+  <text x="519" y="238" font-family="monospace" font-size="11" fill="#9aa3b2" text-anchor="middle">clean sheet each year</text>
+</svg>

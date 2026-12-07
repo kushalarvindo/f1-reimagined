@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="bgMarbles" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c14"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" rx="16" fill="url(#bgMarbles)"/>
+  <text x="320" y="30" font-family="monospace" font-size="11.5" fill="#e4e7ee" text-anchor="middle" letter-spacing="1.5">COOLDOWN LAP: COLLECTING TIRE MARBLES</text>
+
+  <!-- Clean Racing Line -->
+  <rect x="34" y="54" width="320" height="104" rx="12" fill="#11141e" stroke="rgba(255,255,255,0.08)"/>
+  <text x="54" y="80" font-family="monospace" font-size="11.5" fill="#9aa3b2" font-weight="bold">CLEAN RACING LINE</text>
+  <line x1="54" y1="112" x2="334" y2="112" stroke="#e4e7ee" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="54" y="138" font-family="monospace" font-size="11" fill="#6c7488">Swept clean by cars on race pace</text>
+
+  <!-- Off-Line Dirty Rubber Marbles -->
+  <rect x="34" y="172" width="320" height="114" rx="12" fill="#16141a" stroke="rgba(225,6,0,0.28)"/>
+  <text x="54" y="198" font-family="monospace" font-size="11.5" fill="#facc15" font-weight="bold">OFF-LINE RUBBER MARBLES</text>
+  <g fill="#facc15" opacity="0.85">
+    <circle cx="64" cy="224" r="3.5"/><circle cx="92" cy="242" r="4"/><circle cx="118" cy="218" r="3"/>
+    <circle cx="148" cy="236" r="4.5"/><circle cx="176" cy="222" r="3.5"/><circle cx="206" cy="244" r="4"/>
+    <circle cx="238" cy="226" r="3"/><circle cx="268" cy="238" r="4.5"/><circle cx="302" cy="220" r="3.5"/>
+    <circle cx="326" cy="242" r="4"/>
+  </g>
+  <text x="54" y="268" font-family="monospace" font-size="11" fill="#e4e7ee">Driver swerves here after flag</text>
+
+  <!-- Hot Tire + Weigh-in Card -->
+  <rect x="374" y="54" width="234" height="232" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  <circle cx="491" cy="120" r="36" fill="#0d0f15" stroke="#e10600" stroke-width="4"/>
+  <circle cx="491" cy="120" r="18" fill="#161923" stroke="#9aa3b2" stroke-width="2"/>
+  <circle cx="468" cy="150" r="3" fill="#facc15"/><circle cx="486" cy="155" r="3.5" fill="#facc15"/>
+  <circle cx="508" cy="152" r="3" fill="#facc15"/>
+  <text x="491" y="186" font-family="monospace" font-size="12" fill="#00d2be" text-anchor="middle" font-weight="bold">+1 TO +2 KG MARGIN</text>
+  <text x="491" y="210" font-family="monospace" font-size="11.5" fill="#e4e7ee" text-anchor="middle">Hot slicks glue blobs</text>
+  <text x="491" y="228" font-family="monospace" font-size="11.5" fill="#9aa3b2" text-anchor="middle">on before FIA weigh-in</text>
+  <text x="491" y="262" font-family="monospace" font-size="11" fill="#e10600" text-anchor="middle">Avoids underweight DSQ</text>
+</svg>

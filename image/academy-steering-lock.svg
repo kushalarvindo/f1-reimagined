@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="bgSteer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c14"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" rx="16" fill="url(#bgSteer)"/>
+  <text x="320" y="30" font-family="monospace" font-size="11.5" fill="#e4e7ee" text-anchor="middle" letter-spacing="1.5">FRONT WHEEL TURN LOCK COMPARISON</text>
+
+  <!-- Left Card: Normal Road Car (~40 deg) -->
+  <rect x="28" y="54" width="276" height="234" rx="14" fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+  <text x="166" y="80" font-family="monospace" font-size="12" fill="#9aa3b2" text-anchor="middle" font-weight="bold">ROAD CAR (~40° LOCK)</text>
+
+  <path d="M 166,222 Q 166,144 102,118" fill="none" stroke="#00d2be" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="98,116 109,114 105,125" fill="#00d2be"/>
+  <!-- Axle & Wheels tilted 40 deg -->
+  <line x1="112" y1="184" x2="220" y2="184" stroke="#6c7488" stroke-width="3"/>
+  <rect x="94" y="156" width="22" height="52" rx="6" fill="#1d2232" stroke="#9aa3b2" stroke-width="2" transform="rotate(-38 105 182)"/>
+  <rect x="216" y="156" width="22" height="52" rx="6" fill="#1d2232" stroke="#9aa3b2" stroke-width="2" transform="rotate(-34 227 182)"/>
+  <text x="166" y="252" font-family="monospace" font-size="11.5" fill="#00d2be" text-anchor="middle">1.5 steering turns each way</text>
+  <text x="166" y="270" font-family="monospace" font-size="11.5" fill="#9aa3b2" text-anchor="middle">Easy U-turns &amp; parking</text>
+
+  <!-- Right Card: F1 Car (~18 deg) -->
+  <rect x="336" y="54" width="276" height="234" rx="14" fill="rgba(225,6,0,0.05)" stroke="rgba(225,6,0,0.28)" stroke-width="1.5"/>
+  <text x="474" y="80" font-family="monospace" font-size="12" fill="#e10600" text-anchor="middle" font-weight="bold">FORMULA 1 (~18° LOCK)</text>
+
+  <path d="M 474,222 Q 474,148 446,112" fill="none" stroke="#e10600" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="444,108 454,114 443,120" fill="#e10600"/>
+  <!-- Slim F1 Nose & Wishbones + Wheels tilted 18 deg -->
+  <line x1="414" y1="176" x2="534" y2="176" stroke="#9aa3b2" stroke-width="2.5"/>
+  <line x1="414" y1="192" x2="534" y2="192" stroke="#9aa3b2" stroke-width="2.5"/>
+  <polygon points="474,116 488,214 460,214" fill="#e10600" opacity="0.85"/>
+  <rect x="394" y="156" width="24" height="54" rx="6" fill="#161923" stroke="#e4e7ee" stroke-width="2" transform="rotate(-17 406 183)"/>
+  <rect x="530" y="156" width="24" height="54" rx="6" fill="#161923" stroke="#e4e7ee" stroke-width="2" transform="rotate(-16 542 183)"/>
+  <text x="474" y="252" font-family="monospace" font-size="11.5" fill="#e4e7ee" text-anchor="middle">Barely ~0.5 wheel turn</text>
+  <text x="474" y="270" font-family="monospace" font-size="11.5" fill="#9aa3b2" text-anchor="middle">Slim suspension arms for aero</text>
+</svg>
